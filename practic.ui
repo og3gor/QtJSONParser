@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Practic</class>
+ <widget class="QMainWindow" name="Practic">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>816</width>
+    <height>589</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Practic</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPlainTextEdit" name="Data_panel">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>220</y>
+      <width>521</width>
+      <height>271</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QCustomPlot" name="Graph" native="true">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>20</y>
+      <width>771</width>
+      <height>191</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QSplitter" name="splitter">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>500</y>
+      <width>771</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Horizontal</enum>
+    </property>
+    <widget class="QComboBox" name="Device_name"/>
+    <widget class="QComboBox" name="Device_series"/>
+    <widget class="QComboBox" name="Device_sensor"/>
+    <widget class="QPushButton" name="Plotting_button">
+     <property name="text">
+      <string>display graphs</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="">
+    <property name="geometry">
+     <rect>
+      <x>550</x>
+      <y>220</y>
+      <width>241</width>
+      <height>271</height>
+     </rect>
+    </property>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <item>
+      <widget class="QPushButton" name="selecting_a_json_file">
+       <property name="text">
+        <string>to select json</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="Type_of_graph">
+       <item>
+        <property name="text">
+         <string>line graph</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>bar graph</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>dot graph</string>
+        </property>
+       </item>
+      </widget>
+     </item>
+     <item>
+      <widget class="QDateTimeEdit" name="Starting_date"/>
+     </item>
+     <item>
+      <widget class="QDateTimeEdit" name="End_date"/>
+     </item>
+     <item>
+      <widget class="QComboBox" name="Averaging_the_graph">
+       <item>
+        <property name="text">
+         <string>data as is</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>average per hour</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>an average of three hours</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>on average per day</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>maximum and minimum parameters per day</string>
+        </property>
+       </item>
+      </widget>
+     </item>
+     <item>
+      <widget class="QCheckBox" name="Graph_1">
+       <property name="text">
+        <string>Graph №1 green</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QCheckBox" name="Graph_2">
+       <property name="text">
+        <string>Graph №2 red</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QCheckBox" name="Graph_3">
+       <property name="text">
+        <string>Graph №3 blue</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QCheckBox" name="Plot_the_effective_temperature">
+       <property name="text">
+        <string>graph of effective temperature </string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>816</width>
+     <height>20</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>QCustomPlot</class>
+   <extends>QWidget</extends>
+   <header>qcustomplot.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>
